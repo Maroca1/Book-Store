@@ -1,0 +1,135 @@
+.biography {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+  padding: 2rem;
+  background-color: var(--light-grey-color);
+}
+
+.biography-left {
+  width: 50%;
+  margin: 0;
+}
+
+.biography-left img {
+  width: 100%;
+  max-width: max(40vw, 400px);
+  height: auto;
+  border-radius: 10px;
+}
+
+.biography-right {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+.biography-right h1 {
+  font-size: max(2.5vw, 20px);
+  font-family: "Merriweather";
+  font-weight: 500;
+  color: #25272d;
+}
+.biography-right p {
+  font-size: max(1.2vw, 14px);
+  color: #5d6167;
+}
+.biography-right h4 {
+  font-size: max(1.5vw, 16px);
+  font-family: "Poppin-med";
+  font-weight: 10;
+  color: #5f4ecb;
+}
+.biography-btn {
+  background-color: var(--light-grey-color);
+  color: #5f4ecb;
+  border: 1px solid #5f4ecb;
+  padding: 10px 20px;
+  font-size: max(1.2vw, 14px);
+  font-family: "Poppin-med";
+  font-weight: 500;
+  border-radius: max(0.5vw, 5px);
+}
+.biography-btn:hover {
+  background-color: #5f4ecb;
+  color: #ffffff;
+  border: none;
+  transition: 0.5s;
+}
+@media (max-width: 1160px) {
+  .biography {
+    padding: 3rem 4rem;
+  }
+
+  .biography-right h1 {
+    font-size: 2.5rem;
+    text-align: center; /* Qendërzo tekstin */
+  }
+
+  .biography-right p,
+  .biography-right h4 {
+    text-align: center; /* Qendërzo tekstin */
+  }
+}
+
+/* Media query për ekranet deri në 1000px */
+@media (max-width: 1000px) {
+  .biography-right h1 {
+    font-size: 2rem;
+    text-align: center; /* Qendërzo tekstin */
+  }
+
+  .biography-right p,
+  .biography-right h4 {
+    font-size: 1rem;
+    text-align: center; /* Qendërzo tekstin */
+  }
+
+  .biography-btn {
+    font-size: 1rem;
+    padding: 8px 16px;
+    text-align: center; /* Qendërzo butonat */
+  }
+}
+
+/* Media query për ekranet deri në 800px */
+@media (max-width: 800px) {
+  .biography {
+    flex-direction: column; /* Kalon elementet në kolonë */
+    padding: 2rem;
+    text-align: center; /* Qendërzo përmbajtjen */
+  }
+
+  .biography-right {
+    width: 100%;
+    order: -1; /* Vendos tekstin lart */
+    align-items: center; /* Qendërzo tekstin horizontalisht */
+  }
+
+  .biography-left {
+    width: 100%;
+    align-items: center;
+    margin-top: 2rem; /* Shto hapësirë mbi fotografinë */
+  }
+
+  .biography-left img {
+    max-width: 90%; /* Kufizo madhësinë e fotografisë */
+    margin: 0 auto; /* Qendërzo fotografinë */
+  }
+
+  .biography-right h1,
+  .biography-right h4,
+  .biography-right p {
+    text-align: center; /* Qendërzo tekstin */
+  }
+
+  .biography-btn {
+    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+}

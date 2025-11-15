@@ -1,0 +1,21 @@
+.bp-bnr {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: var(--light-grey-color);
+}
+
+.bp-bnr h2 {
+  font-size: max(5vw, 32px);
+  font-family: "Merriweather", serif;
+  margin-bottom: 20px;
+  color: #1c1c1c;
+}
+
+.bp-bnr p {
+  max-width: 600px;
+  font-family: "poppin-med", sans-serif;
+  margin: 0 auto;
+  font-size: 13px;
+  color: #7e7e7e;
+  line-height: 1.6;
+}

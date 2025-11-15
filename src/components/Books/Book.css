@@ -1,0 +1,28 @@
+.book-card {
+  width: 180px;
+  padding: 10px;
+  text-align: left;
+}
+
+.book-card img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.book-card .book-category {
+  font-size: 12px;
+  color: gray;
+  margin-top: 5px;
+}
+
+.book-card .book-title {
+  font-size: 14px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.book-card .book-price {
+  font-size: 13px;
+  color: #333;
+  margin-top: 3px;
+}

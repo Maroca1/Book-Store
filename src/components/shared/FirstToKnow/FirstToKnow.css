@@ -1,0 +1,21 @@
+.first-to-know {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.first-to-know h2 {
+  font-size: 36px;
+  font-family: "merriweather", serif;
+  margin-bottom: 20px;
+  color: #1c1c1c;
+}
+
+.first-to-know p {
+  max-width: 600px;
+  font-family: "poppin-med", sans-serif;
+  margin: 0 auto;
+  font-size: 15px;
+  color: #7e7e7e;
+  line-height: 1.6;
+}

@@ -1,0 +1,10 @@
+:root {
+  --purple: #5f4ecb;
+  --darkGrey: #25272d;
+  --grey: #5d6167;
+  --lightGrey: #f2f5f7;
+
+  --text-color: var(--darkGrey);
+  --bg-color: var(--lightGrey);
+  --border-color: #e0e0e0;
+}

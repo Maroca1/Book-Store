@@ -1,0 +1,161 @@
+.books-section {
+  margin: 0;
+  padding: 40px 20px;
+  background-color: var(--light-grey-color);
+  text-align: center;
+}
+
+.books-header {
+  background-color: var(--light-grey-color);
+}
+
+.books-header h2 {
+  font-size: 36px;
+  font-family: "merriweather";
+  margin-bottom: 10px;
+  color: #1e1e1e;
+}
+
+.books-header p {
+  font-size: 16px;
+  font-family: "Poppin-reg";
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  color: #555;
+}
+
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 20px;
+}
+
+.book-item {
+  position: relative;
+  display: block;
+  background: var(--light-grey-color);
+  border-radius: 1px;
+  overflow: hidden;
+  text-align: left;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s;
+  z-index: 1;
+  transition: 0.2s;
+}
+
+.book-item:hover .add-crd {
+  opacity: 0.6;
+}
+
+.book-item:hover .add-crd svg {
+  opacity: 0.6;
+}
+.add-crd {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #fff;
+  z-index: 2;
+  transition: 0.2s !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+}
+.add-crd svg {
+  width: 60%;
+  height: 60%;
+  color: #000;
+  opacity: 0;
+  transition: 0.2s;
+  transition: 0.2s !important;
+}
+
+.add-crd:hover {
+  opacity: 1 !important;
+}
+.add-crd :hover svg {
+  opacity: 1 !important;
+}
+
+.book-image-container {
+  position: relative;
+}
+
+.book-image-container img {
+  width: 100%;
+  display: block;
+}
+
+.book-sale-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: white;
+  color: black;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.book-details {
+  background-color: var(--light-grey-color);
+  padding: 15px 0;
+}
+
+.book-genre {
+  font-family: "poppin-reg";
+  color: #888;
+  font-size: 14px;
+}
+
+.book-title {
+  font-size: 18px;
+  font-family: "merriweather";
+  margin: 5px 0;
+}
+
+.book-price {
+  font-size: 12px;
+  font-family: "poppin-reg";
+  font-weight: bold;
+}
+
+.book-old-price {
+  text-decoration: line-through;
+  color: #999;
+  margin-right: 8px;
+}
+
+.books-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.books-shop-button {
+  background-color: var(--light-grey-color);
+  color: #5f4ecb;
+  border: 1px solid #5f4ecb;
+  padding: 10px 20px;
+  font-size: max(1.2vw, 14px);
+  font-family: "Poppin-med";
+  font-weight: 500;
+  border-radius: max(0.5vw, 5px);
+  cursor: pointer;
+}
+
+.books-shop-button:hover {
+  background-color: #5f4ecb;
+  color: #ffffff;
+  border: none;
+  transition: 0.5s;
+}

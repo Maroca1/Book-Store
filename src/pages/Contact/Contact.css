@@ -1,0 +1,147 @@
+/* Kjo siguron që faqja të ketë background në gjithë gjerësinë */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--light-grey-color);
+  font-family: "Georgia", serif;
+}
+
+.contact-wrapper {
+  min-height: 100vh;
+  width: 100%;
+}
+header {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Container */
+.contact-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  color: #1a1a1a;
+}
+
+/* Header Section */
+.contact-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.contact-header h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.contact-header p {
+  font-size: 16px;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Grid Section */
+.contact-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* Mail Info */
+.contact-mail h2 {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.contact-mail svg {
+  margin-right: 8px;
+  color: #5c3ef9;
+  font-size: 20px;
+}
+
+.contact-mail p {
+  font-size: 16px;
+  color: #606060;
+  margin: 4px 0;
+}
+
+/* Form */
+.contact-form h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.contact-form p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  outline: none;
+  background-color: #fff;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.contact-btn {
+  padding: 10px 20px;
+  font-size: 14px;
+  color: #5c3ef9;
+  background-color: transparent;
+  border: 1px solid #5c3ef9;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+  background-color: #5c3ef9;
+  color: #fff;
+}
+
+/* Ikonat HORIZONTALISHT */
+.contact-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-direction: row; /* Ky është çelësi për t’i vendosur horizontalisht */
+}
+
+.contact-icons a {
+  color: #5c3ef9;
+  font-size: 20px;
+  transition: transform 0.2s;
+}
+
+.contact-icons a:hover {
+  transform: scale(1.1);
+}
+
+/* Responsive për mobile */
+@media (max-width: 992px) {
+  .contact-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .contact-icons {
+    margin-top: 20px;
+  }
+}

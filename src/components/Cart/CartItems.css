@@ -1,0 +1,223 @@
+.sidebar {
+  margin: 0;
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 30%;
+  height: 100%;
+  background-color: #fff;
+  box-shadow: -2px 0 10px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  z-index: 1000;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sidebar-header {
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.sidebar-header h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #25272d;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #555;
+}
+
+.cart-items {
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.cart-item-image {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.cart-item-details {
+  flex-grow: 1;
+}
+
+.cart-item-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.cart-item-quantity {
+  font-size: 14px;
+  color: #555;
+}
+
+.remove-item-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #555;
+}
+
+.sidebar-footer {
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: #fff; /* Siguro që ngjyra e sfondit të jetë e njëjtë */
+}
+
+.subtotal {
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.closee-btn {
+  background-color: #5f4ecb;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.closee-btn:hover {
+  background-color: #4a3ba6;
+}
+.checkout-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: transparent;
+  border: 2px solid #7c4dff;
+  color: #7c4dff;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.checkout-btn:hover {
+  background-color: #7c4dff;
+  color: white;
+}
+/* Për ekranet më të vegjël se 768px (tableta dhe mobile) */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%; /* Mbulo të gjithë gjerësinë e ekranit */
+    height: 100%; /* Mbulo të gjithë lartësinë e ekranit */
+    padding: 15px; /* Redukto padding për ekranet më të vegjël */
+    box-shadow: none; /* Hiq hijen për një pamje më të pastër */
+  }
+
+  .sidebar-header h2 {
+    font-size: 20px; /* Redukto madhësinë e titullit */
+    text-align: center; /* Qendro titullin */
+  }
+
+  .cart-items {
+    flex-grow: 1;
+    overflow-y: auto; /* Lejo scroll nëse ka shumë artikuj */
+  }
+
+  .cart-item {
+    flex-direction: row; /* Mbaj artikujt në rresht për një pamje të pastër */
+    align-items: center;
+    margin-bottom: 10px;
+  }
+
+  .cart-item-image {
+    width: 60px; /* Madhësi më e vogël për imazhet */
+    height: 60px;
+    margin-right: 10px;
+  }
+
+  .cart-item-details {
+    flex-grow: 1;
+    font-size: 14px; /* Redukto madhësinë e tekstit */
+  }
+
+  .cart-item-title {
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+  .cart-item-quantity {
+    font-size: 12px;
+    color: #555;
+  }
+
+  .sidebar-footer {
+    padding-top: 10px;
+    border-top: 1px solid #ddd;
+    background-color: #fff;
+  }
+
+  .subtotal {
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+
+  .closee-btn,
+  .checkout-btn {
+    font-size: 14px; /* Redukto madhësinë e tekstit të butonave */
+    padding: 10px; /* Redukto padding për butonat */
+    margin-bottom: 10px; /* Shto hapësirë midis butonave */
+  }
+}
+
+/* Për ekranet më të vegjël se 480px (mobile të vegjël) */
+@media (max-width: 480px) {
+  .sidebar {
+    padding: 10px; /* Redukto padding për ekranet shumë të vegjël */
+  }
+
+  .sidebar-header h2 {
+    font-size: 18px; /* Redukto madhësinë e titullit për ekranet shumë të vegjël */
+  }
+
+  .cart-item-image {
+    width: 50px; /* Madhësi më e vogël për imazhet */
+    height: 50px;
+  }
+
+  .cart-item-title {
+    font-size: 12px; /* Redukto madhësinë e titullit */
+  }
+
+  .cart-item-quantity {
+    font-size: 10px; /* Redukto madhësinë e tekstit për sasinë */
+  }
+
+  .closee-btn,
+  .checkout-btn {
+    font-size: 12px; /* Redukto madhësinë e tekstit të butonave */
+    padding: 8px; /* Redukto padding për butonat */
+  }
+}
